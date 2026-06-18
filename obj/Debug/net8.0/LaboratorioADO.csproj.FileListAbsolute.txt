@@ -1,0 +1,14 @@
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\bin\Debug\net8.0\LaboratorioADO.exe
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\bin\Debug\net8.0\LaboratorioADO.deps.json
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\bin\Debug\net8.0\LaboratorioADO.runtimeconfig.json
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\bin\Debug\net8.0\LaboratorioADO.dll
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\bin\Debug\net8.0\LaboratorioADO.pdb
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.AssemblyInfoInputs.cache
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.AssemblyInfo.cs
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.csproj.CoreCompileInputs.cache
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.dll
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\refint\LaboratorioADO.dll
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.pdb
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\LaboratorioADO.genruntimeconfig.cache
+C:\Users\antot\OneDrive\Documentos\facultad\Programación III\TP LOS 3 MOTORES\LaboratorioADO - Nadia Antonella Ruiz C8\obj\Debug\net8.0\ref\LaboratorioADO.dll
